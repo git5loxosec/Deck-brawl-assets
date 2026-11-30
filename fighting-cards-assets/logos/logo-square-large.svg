@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+<g transform="translate(64,64) scale(0.875)">
+  <g transform="scale(1.0)">
+    <!-- Outer Octagon Arena Ring -->
+    <polygon points="312,64 712,64 960,312 960,712 712,960 312,960 64,712 64,312"
+             fill="#121722" stroke="#F2F4F8" stroke-width="48" stroke-linejoin="round"/>
+    <polygon points="336,112 688,112 912,336 912,688 688,912 336,912 112,688 112,336"
+             fill="none" stroke="#FFD000" stroke-width="22" stroke-linejoin="round"/>
+    <!-- Left Card -->
+    <g transform="rotate(-14 440 512)">
+      <rect x="230" y="210" width="320" height="480" rx="34" fill="#1E2638" stroke="#F2F4F8" stroke-width="28"/>
+      <polygon points="390,340 464,450 390,560 316,450" fill="#FFD000"/>
+    </g>
+    <!-- Right Card -->
+    <g transform="rotate(14 584 512)">
+      <rect x="474" y="250" width="320" height="480" rx="34" fill="#1E2638" stroke="#F2F4F8" stroke-width="28"/>
+      <polygon points="634,380 708,490 634,600 560,490" fill="#FF2A3C"/>
+    </g>
+    <!-- Central Combat Slash / Lightning Cleave -->
+    <polygon points="160,810 845,165 880,255 240,860" fill="#FF2A3C" stroke="#F2F4F8" stroke-width="24" stroke-linejoin="round"/>
+    <polygon points="360,640 720,300 740,340 390,670" fill="#FFD000"/>
+  </g>
+</g>
+  <polyline points="40,160 40,40 160,40" stroke="#FFD000" stroke-width="24" stroke-linecap="square"/>
+  <polyline points="864,40 984,40 984,160" stroke="#FFD000" stroke-width="24" stroke-linecap="square"/>
+  <polyline points="40,864 40,984 160,984" stroke="#FF2A3C" stroke-width="24" stroke-linecap="square"/>
+  <polyline points="864,984 984,984 984,864" stroke="#FF2A3C" stroke-width="24" stroke-linecap="square"/>
+
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256" fill="none">
+  <defs>
+    <clipPath id="tapeClip">
+      <rect x="0" y="32" width="1024" height="192"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="32" width="1024" height="192" fill="#181A1F" fill-opacity="0.92"/>
+  <g clip-path="url(#tapeClip)">
+    <polygon points="-256,224 -208,224 -80,32 -128,32" fill="#FFC400"/>
+    <polygon points="-160,224 -112,224 16,32 -32,32" fill="#FFC400"/>
+    <polygon points="-64,224 -16,224 112,32 64,32" fill="#FFC400"/>
+    <polygon points="32,224 80,224 208,32 160,32" fill="#FFC400"/>
+    <polygon points="128,224 176,224 304,32 256,32" fill="#FFC400"/>
+    <polygon points="224,224 272,224 400,32 352,32" fill="#FFC400"/>
+    <polygon points="320,224 368,224 496,32 448,32" fill="#FFC400"/>
+    <polygon points="416,224 464,224 592,32 544,32" fill="#FFC400"/>
+    <polygon points="512,224 560,224 688,32 640,32" fill="#FFC400"/>
+    <polygon points="608,224 656,224 784,32 736,32" fill="#FFC400"/>
+    <polygon points="704,224 752,224 880,32 832,32" fill="#FFC400"/>
+    <polygon points="800,224 848,224 976,32 928,32" fill="#FFC400"/>
+    <polygon points="896,224 944,224 1072,32 1024,32" fill="#FFC400"/>
+    <polygon points="992,224 1040,224 1168,32 1120,32" fill="#FFC400"/>
+    <polygon points="1088,224 1136,224 1264,32 1216,32" fill="#FFC400"/>
+    <polygon points="1184,224 1232,224 1360,32 1312,32" fill="#FFC400"/>
+  </g>
+  <rect x="0" y="24" width="1024" height="8" fill="#FFC400"/>
+  <rect x="0" y="224" width="1024" height="8" fill="#FFC400"/>
+  <rect x="0" y="32" width="1024" height="192" stroke="#0D0E12" stroke-width="4" opacity="0.6"/>
+</svg>

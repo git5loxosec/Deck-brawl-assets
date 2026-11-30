@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="outfit-simple">
+    <polygon points="218,170 242,164 256,198 270,164 294,170 284,284 256,294 228,284" fill="#F1F5F9" stroke="none"/>
+    <polygon points="256,198 270,164 294,170 284,284 256,294" fill="#CBD5E1" stroke="none"/>
+    <polyline points="236,168 256,204 276,168" fill="none" stroke="#0E1118" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="218,170 242,164 256,198 270,164 294,170 284,284 256,294 228,284" fill="none" stroke="#0E1118" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+</svg>

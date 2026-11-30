@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="160" viewBox="0 0 512 160" fill="none">
+<g transform="translate(14,12) scale(0.132)">
+  <g transform="scale(1.0)">
+    <!-- Outer Octagon Arena Ring -->
+    <polygon points="312,64 712,64 960,312 960,712 712,960 312,960 64,712 64,312"
+             fill="#121722" stroke="#F2F4F8" stroke-width="48" stroke-linejoin="round"/>
+    <polygon points="336,112 688,112 912,336 912,688 688,912 336,912 112,688 112,336"
+             fill="none" stroke="#FFD000" stroke-width="22" stroke-linejoin="round"/>
+    <!-- Left Card -->
+    <g transform="rotate(-14 440 512)">
+      <rect x="230" y="210" width="320" height="480" rx="34" fill="#1E2638" stroke="#F2F4F8" stroke-width="28"/>
+      <polygon points="390,340 464,450 390,560 316,450" fill="#FFD000"/>
+    </g>
+    <!-- Right Card -->
+    <g transform="rotate(14 584 512)">
+      <rect x="474" y="250" width="320" height="480" rx="34" fill="#1E2638" stroke="#F2F4F8" stroke-width="28"/>
+      <polygon points="634,380 708,490 634,600 560,490" fill="#FF2A3C"/>
+    </g>
+    <!-- Central Combat Slash / Lightning Cleave -->
+    <polygon points="160,810 845,165 880,255 240,860" fill="#FF2A3C" stroke="#F2F4F8" stroke-width="24" stroke-linejoin="round"/>
+    <polygon points="360,640 720,300 740,340 390,670" fill="#FFD000"/>
+  </g>
+</g>
+  <path d="M 2,26 V 2 H 18 M 2,14 H 14" transform="translate(184,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 4,2 H 16 M 10,2 V 26 M 4,26 H 16" transform="translate(222,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 18,6 V 2 H 2 V 26 H 18 V 14 H 10" transform="translate(260,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 2,2 V 26 M 18,2 V 26 M 2,14 H 18" transform="translate(298,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 1,2 H 19 M 10,2 V 26" transform="translate(336,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 4,2 H 16 M 10,2 V 26 M 4,26 H 16" transform="translate(374,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 2,26 V 2 L 18,26 V 2" transform="translate(412,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 18,6 V 2 H 2 V 26 H 18 V 14 H 10" transform="translate(450,34) scale(1.35,1.35)" fill="none" stroke="#F2F4F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 18,6 V 2 H 2 V 26 H 18 V 22" transform="translate(184,92) scale(1.45,1.35)" fill="none" stroke="#FFD000" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 2,26 V 8 L 10,2 L 18,8 V 26 M 2,16 H 18" transform="translate(226,92) scale(1.45,1.35)" fill="none" stroke="#FFD000" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 2,26 V 2 H 16 L 18,5 V 12 L 14,14 H 2 M 12,14 L 18,26" transform="translate(268,92) scale(1.45,1.35)" fill="none" stroke="#FFD000" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 2,2 H 14 L 18,6 V 22 L 14,26 H 2 Z" transform="translate(310,92) scale(1.45,1.35)" fill="none" stroke="#FFD000" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M 18,5 V 2 H 2 V 14 H 18 V 26 H 2 V 23" transform="translate(352,92) scale(1.45,1.35)" fill="none" stroke="#FFD000" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="408" y="106" width="84" height="10" rx="2" fill="#FF2A3C"/>
+</svg>

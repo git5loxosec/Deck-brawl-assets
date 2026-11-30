@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <g stroke="#90A4AE" stroke-width="2" opacity="0.35">
+    <polygon points="32,32 492,32 492,452 452,492 32,492" fill="#263238" fill-opacity="0.22"/>
+    <polygon points="532,32 992,32 992,492 572,492 532,452" fill="#263238" fill-opacity="0.22"/>
+    <polygon points="32,532 452,532 492,572 492,992 32,992" fill="#263238" fill-opacity="0.22"/>
+    <polygon points="572,532 992,532 992,992 532,992 532,572" fill="#263238" fill-opacity="0.22"/>
+  </g>
+  <g stroke="#CFD8DC" stroke-width="1" opacity="0.25">
+    <line x1="52" y1="60" x2="465" y2="60"/>
+    <line x1="559" y1="60" x2="972" y2="60"/>
+    <line x1="52" y1="964" x2="465" y2="964"/>
+    <line x1="559" y1="964" x2="972" y2="964"/>
+  </g>
+  <g fill="#B0BEC5" opacity="0.45">
+    <circle cx="56" cy="56" r="5"/><circle cx="468" cy="56" r="5"/><circle cx="56" cy="468" r="5"/>
+    <circle cx="556" cy="56" r="5"/><circle cx="968" cy="56" r="5"/><circle cx="968" cy="468" r="5"/>
+    <circle cx="56" cy="556" r="5"/><circle cx="56" cy="968" r="5"/><circle cx="468" cy="968" r="5"/>
+    <circle cx="968" cy="556" r="5"/><circle cx="556" cy="968" r="5"/><circle cx="968" cy="968" r="5"/>
+  </g>
+</svg>

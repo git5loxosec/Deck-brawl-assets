@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="outfit-jacket">
+    <polygon points="204,172 238,160 256,184 274,160 308,172 296,268 264,274 264,196 248,196 248,274 216,268" fill="#1F2937" stroke="none"/>
+    <polygon points="256,184 274,160 308,172 296,268 264,274 264,196" fill="#111827" stroke="none"/>
+    <polygon points="224,164 238,150 256,174 274,150 288,164 276,180 256,188 236,180" fill="#374151" stroke="#0E1118" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="204,172 238,160 256,184 274,160 308,172 296,268 264,274 264,196 248,196 248,274 216,268" fill="none" stroke="#0E1118" stroke-width="8" stroke-linejoin="round"/>
+    <line x1="218" y1="254" x2="246" y2="258" stroke="#FFD000" stroke-width="5" stroke-linecap="round"/>
+    <line x1="266" y1="258" x2="294" y2="254" stroke="#FFD000" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

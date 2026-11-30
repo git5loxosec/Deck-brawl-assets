@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="goldEmblem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="50%" stop-color="#FFB300"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </linearGradient>
+  </defs>
+  <polygon points="128,22 216,62 200,168 128,234 56,168 40,62" fill="#1C2331" fill-opacity="0.88" stroke="url(#goldEmblem)" stroke-width="6"/>
+  <polygon points="128,40 198,72 185,158 128,212 71,158 58,72" stroke="#FFE066" stroke-width="2" opacity="0.65"/>
+  <polygon points="84,162 162,74 176,86 98,174" fill="#E0F7FA"/>
+  <polygon points="172,162 94,74 80,86 158,174" fill="#E0F7FA"/>
+  <polygon points="128,62 146,96 128,116 110,96" fill="url(#goldEmblem)"/>
+  <circle cx="128" cy="128" r="14" fill="#FF3D00" stroke="#FFE066" stroke-width="3"/>
+</svg>

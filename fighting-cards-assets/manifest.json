@@ -1,0 +1,1614 @@
+{
+  "game": "Fighting Cards",
+  "total_assets": 259,
+  "categories": {
+    "bg-decorations": 6,
+    "cards": 3,
+    "chairs-players": 6,
+    "decorative": 11,
+    "effects": 28,
+    "icons-card-types": 10,
+    "icons-ui": 50,
+    "logos": 6,
+    "stickmen": 134,
+    "table": 2,
+    "wallpapers": 3
+  },
+  "assets": [
+    {
+      "path": "bg-decorations/bg-arena-marks.svg",
+      "bytes": 3502,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "bg-decorations/bg-corner-lights.png",
+      "bytes": 55258,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "bg-decorations/bg-dark-texture.webp",
+      "bytes": 86950,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "bg-decorations/bg-energy-lines.svg",
+      "bytes": 1998,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "bg-decorations/bg-hazard-tapes.svg",
+      "bytes": 1690,
+      "width": "1024",
+      "height": "256"
+    },
+    {
+      "path": "bg-decorations/bg-metal-panels.svg",
+      "bytes": 1260,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "cards/card-back.webp",
+      "bytes": 83906,
+      "width": 600,
+      "height": 840,
+      "mode": "RGB"
+    },
+    {
+      "path": "cards/card-front-template.webp",
+      "bytes": 19176,
+      "width": 600,
+      "height": 840,
+      "mode": "RGB"
+    },
+    {
+      "path": "cards/card-front-wildcard.webp",
+      "bytes": 38436,
+      "width": 600,
+      "height": 840,
+      "mode": "RGB"
+    },
+    {
+      "path": "chairs-players/chair-default.svg",
+      "bytes": 1287,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "chairs-players/chair-occupied.svg",
+      "bytes": 1513,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "chairs-players/indicator-active.svg",
+      "bytes": 573,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "chairs-players/indicator-eliminated.svg",
+      "bytes": 618,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "chairs-players/indicator-turn.svg",
+      "bytes": 405,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "chairs-players/player-avatar-frame.svg",
+      "bytes": 863,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-arena-corner.svg",
+      "bytes": 372,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-attack-symbol.svg",
+      "bytes": 468,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-damage-marks.svg",
+      "bytes": 766,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-emblem.svg",
+      "bytes": 913,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-geo-pattern.svg",
+      "bytes": 6510,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "decorative/deco-glow-lines.png",
+      "bytes": 17978,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "decorative/deco-metal-plate.svg",
+      "bytes": 1150,
+      "width": "512",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-panel-frame.svg",
+      "bytes": 805,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "decorative/deco-particles.png",
+      "bytes": 73118,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "decorative/deco-rivets.svg",
+      "bytes": 2789,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "decorative/deco-soft-shadow.png",
+      "bytes": 26227,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-block.png",
+      "bytes": 273748,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-combo.png",
+      "bytes": 328268,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-counter.png",
+      "bytes": 228519,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-dodge.png",
+      "bytes": 172099,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-elimination.png",
+      "bytes": 523368,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-flash.png",
+      "bytes": 89426,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-heal.png",
+      "bytes": 389814,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-kick.png",
+      "bytes": 191904,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-punch.png",
+      "bytes": 763149,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-smoke.png",
+      "bytes": 211079,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-sparks.png",
+      "bytes": 249573,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-speedlines.png",
+      "bytes": 33059,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-victory.png",
+      "bytes": 267472,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/1024/effect-wildcard.png",
+      "bytes": 555665,
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-block.png",
+      "bytes": 171958,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-combo.png",
+      "bytes": 208983,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-counter.png",
+      "bytes": 123466,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-dodge.png",
+      "bytes": 93589,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-elimination.png",
+      "bytes": 271736,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-flash.png",
+      "bytes": 81760,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-heal.png",
+      "bytes": 211644,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-kick.png",
+      "bytes": 127546,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-punch.png",
+      "bytes": 347293,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-smoke.png",
+      "bytes": 103765,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-sparks.png",
+      "bytes": 152714,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-speedlines.png",
+      "bytes": 90334,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-victory.png",
+      "bytes": 181311,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "effects/512/effect-wildcard.png",
+      "bytes": 219779,
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "icons-card-types/icon-type-attack.svg",
+      "bytes": 723,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-block.svg",
+      "bytes": 519,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-combo.svg",
+      "bytes": 509,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-defense.svg",
+      "bytes": 610,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-dodge.svg",
+      "bytes": 539,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-draw.svg",
+      "bytes": 516,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-heal.svg",
+      "bytes": 341,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-reverse.svg",
+      "bytes": 475,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-skip.svg",
+      "bytes": 474,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-card-types/icon-type-wildcard.svg",
+      "bytes": 700,
+      "width": "128",
+      "height": "128"
+    },
+    {
+      "path": "icons-ui/48/icon-arrow-left.svg",
+      "bytes": 349,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-arrow-right.svg",
+      "bytes": 349,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-attack.svg",
+      "bytes": 472,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-back.svg",
+      "bytes": 353,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-camera.svg",
+      "bytes": 355,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-cancel.svg",
+      "bytes": 343,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-card.svg",
+      "bytes": 311,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-close.svg",
+      "bytes": 350,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-confirm.svg",
+      "bytes": 225,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-deck.svg",
+      "bytes": 521,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-defense.svg",
+      "bytes": 255,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-discard.svg",
+      "bytes": 483,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-elimination.svg",
+      "bytes": 826,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-health.svg",
+      "bytes": 271,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-help.svg",
+      "bytes": 440,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-new-game.svg",
+      "bytes": 240,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-pause.svg",
+      "bytes": 402,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-restart.svg",
+      "bytes": 347,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-rules.svg",
+      "bytes": 402,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-settings.svg",
+      "bytes": 444,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-sound.svg",
+      "bytes": 496,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-stamina.svg",
+      "bytes": 257,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-target.svg",
+      "bytes": 756,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-vibration.svg",
+      "bytes": 503,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/48/icon-victory.svg",
+      "bytes": 748,
+      "width": "48",
+      "height": "48"
+    },
+    {
+      "path": "icons-ui/96/icon-arrow-left.svg",
+      "bytes": 349,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-arrow-right.svg",
+      "bytes": 349,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-attack.svg",
+      "bytes": 472,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-back.svg",
+      "bytes": 353,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-camera.svg",
+      "bytes": 355,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-cancel.svg",
+      "bytes": 343,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-card.svg",
+      "bytes": 311,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-close.svg",
+      "bytes": 350,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-confirm.svg",
+      "bytes": 225,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-deck.svg",
+      "bytes": 521,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-defense.svg",
+      "bytes": 255,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-discard.svg",
+      "bytes": 483,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-elimination.svg",
+      "bytes": 826,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-health.svg",
+      "bytes": 271,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-help.svg",
+      "bytes": 440,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-new-game.svg",
+      "bytes": 240,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-pause.svg",
+      "bytes": 402,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-restart.svg",
+      "bytes": 347,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-rules.svg",
+      "bytes": 402,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-settings.svg",
+      "bytes": 444,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-sound.svg",
+      "bytes": 496,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-stamina.svg",
+      "bytes": 257,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-target.svg",
+      "bytes": 756,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-vibration.svg",
+      "bytes": 503,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "icons-ui/96/icon-victory.svg",
+      "bytes": 748,
+      "width": "96",
+      "height": "96"
+    },
+    {
+      "path": "logos/logo-card-back.svg",
+      "bytes": 1594,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "logos/logo-horizontal.svg",
+      "bytes": 3910,
+      "width": "512",
+      "height": "160"
+    },
+    {
+      "path": "logos/logo-main.svg",
+      "bytes": 1300,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "logos/logo-mono.svg",
+      "bytes": 1000,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "logos/logo-small.svg",
+      "bytes": 1297,
+      "width": "256",
+      "height": "256"
+    },
+    {
+      "path": "logos/logo-square-large.svg",
+      "bytes": 1766,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-blue.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-green.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-orange.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-pink.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-purple.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-red.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-turquoise.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-block-yellow.svg",
+      "bytes": 10497,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-blue.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-green.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-orange.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-pink.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-purple.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-red.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-turquoise.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-celebrate-yellow.svg",
+      "bytes": 10290,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-blue.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-green.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-orange.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-pink.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-purple.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-red.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-turquoise.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-combat-yellow.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-blue.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-green.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-orange.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-pink.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-purple.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-red.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-turquoise.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-defeated-yellow.svg",
+      "bytes": 10268,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-blue.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-green.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-orange.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-pink.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-purple.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-red.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-turquoise.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-dodge-yellow.svg",
+      "bytes": 10623,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-blue.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-green.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-orange.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-pink.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-purple.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-red.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-turquoise.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-kick-yellow.svg",
+      "bytes": 10509,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-blue.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-green.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-orange.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-pink.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-purple.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-red.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-turquoise.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-neutral-yellow.svg",
+      "bytes": 10347,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-blue.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-green.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-orange.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-pink.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-purple.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-red.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-turquoise.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/1024/stickman-punch-yellow.svg",
+      "bytes": 10508,
+      "width": "1024",
+      "height": "1024"
+    },
+    {
+      "path": "stickmen/512/stickman-block-blue.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-green.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-orange.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-pink.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-purple.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-red.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-turquoise.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-block-yellow.svg",
+      "bytes": 8604,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-blue.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-green.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-orange.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-pink.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-purple.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-red.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-turquoise.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-celebrate-yellow.svg",
+      "bytes": 8403,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-blue.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-green.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-orange.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-pink.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-purple.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-red.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-turquoise.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-combat-yellow.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-blue.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-green.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-orange.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-pink.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-purple.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-red.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-turquoise.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-defeated-yellow.svg",
+      "bytes": 8377,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-blue.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-green.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-orange.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-pink.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-purple.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-red.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-turquoise.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-dodge-yellow.svg",
+      "bytes": 8730,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-blue.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-green.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-orange.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-pink.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-purple.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-red.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-turquoise.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-kick-yellow.svg",
+      "bytes": 8616,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-blue.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-green.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-orange.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-pink.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-purple.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-red.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-turquoise.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-neutral-yellow.svg",
+      "bytes": 8454,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-blue.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-green.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-orange.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-pink.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-purple.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-red.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-turquoise.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/512/stickman-punch-yellow.svg",
+      "bytes": 8615,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/custom/head-round.svg",
+      "bytes": 649,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/custom/head-square.svg",
+      "bytes": 714,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/custom/head-visor.svg",
+      "bytes": 744,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/custom/outfit-belt.svg",
+      "bytes": 619,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/custom/outfit-jacket.svg",
+      "bytes": 922,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "stickmen/custom/outfit-simple.svg",
+      "bytes": 614,
+      "width": "512",
+      "height": "512"
+    },
+    {
+      "path": "table/table-arena.webp",
+      "bytes": 141650,
+      "width": 2400,
+      "height": 1350,
+      "mode": "RGB"
+    },
+    {
+      "path": "table/table-texture.webp",
+      "bytes": 595270,
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "path": "wallpapers/wallpaper-desktop.webp",
+      "bytes": 192360,
+      "width": 2560,
+      "height": 1440,
+      "mode": "RGB"
+    },
+    {
+      "path": "wallpapers/wallpaper-mobile.webp",
+      "bytes": 340882,
+      "width": 1440,
+      "height": 2560,
+      "mode": "RGB"
+    },
+    {
+      "path": "wallpapers/wallpaper-tablet.webp",
+      "bytes": 206934,
+      "width": 2048,
+      "height": 1536,
+      "mode": "RGB"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="outfit-belt">
+    <polygon points="224,258 288,258 284,280 228,280" fill="#1E2430" stroke="#0E1118" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="242" y="255" width="28" height="28" rx="4" fill="#FFD000" stroke="#0E1118" stroke-width="6"/>
+    <polygon points="246,280 232,326 248,328 256,284" fill="#1E2430" stroke="#0E1118" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="266,280 282,320 268,324 258,284" fill="#1E2430" stroke="#0E1118" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>

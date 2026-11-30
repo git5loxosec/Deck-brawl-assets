@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="magentaGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A85" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" stroke-linecap="round">
+    <polyline points="40,220 260,220 340,140 720,140 820,40" stroke="url(#cyanGrad)" stroke-width="3"/>
+    <polyline points="60,255 275,255 360,170 700,170" stroke="url(#cyanGrad)" stroke-width="1.5" opacity="0.6"/>
+    <polyline points="984,804 764,804 684,884 304,884 204,984" stroke="url(#cyanGrad)" stroke-width="3"/>
+    <polyline points="40,760 190,610 190,390 290,290" stroke="url(#magentaGrad)" stroke-width="2.5"/>
+    <polyline points="984,264 834,414 834,634 734,734" stroke="url(#magentaGrad)" stroke-width="2.5"/>
+    <line x1="120" y1="920" x2="420" y2="620" stroke="url(#cyanGrad)" stroke-width="2" opacity="0.55"/>
+    <line x1="604" y1="404" x2="904" y2="104" stroke="url(#magentaGrad)" stroke-width="2" opacity="0.55"/>
+    <circle cx="340" cy="140" r="5" fill="#00E5FF" opacity="0.9"/>
+    <circle cx="684" cy="884" r="5" fill="#00E5FF" opacity="0.9"/>
+    <circle cx="290" cy="290" r="4" fill="#FF2A85" opacity="0.9"/>
+    <circle cx="734" cy="734" r="4" fill="#FF2A85" opacity="0.9"/>
+  </g>
+</svg>
